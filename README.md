@@ -1,5 +1,5 @@
 # Sujita Hariprasad — Personal Portfolio
-
+🌐 **Live Portfolio:** https://sujita-hariprasad-portfolio.vercel.app/
 A personal portfolio website showcasing my journey as a Computer Science Engineering student, aspiring web developer and problem solver.
 
 Built with **React, JavaScript, CSS and GSAP**, this portfolio brings together my projects, technical skills, internship experiences, achievements and learning journey in one place.
